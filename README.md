@@ -1,5 +1,7 @@
 # Time Remainder
 
+**English** · [Русский](README.ru.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 A small Windows timer app. When a timer is due it can play a sound, run a command, show a notification, or open a window that waits for you.
 
 The interface is built on [chrome_gui](https://github.com/L0LC0D3/chrome_gui). The program is a single `TimeRemainder.exe` with nothing to install.
@@ -80,7 +82,7 @@ This builds, runs the tests, and puts the program in `dist\`.
 | Path | Holds |
 | --- | --- |
 | `src/core` | Scheduling, storage, languages, commands, sound |
-| `src/ui` | The four screens |
+| `src/ui` | The screens and the first-run tour |
 | `tests` | Tests for `src/core` |
 | `third_party/chrome_gui` | chrome_gui (MIT), with one fix noted in `VENDORED.txt` |
 
