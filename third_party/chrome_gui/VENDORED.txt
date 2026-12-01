@@ -1,0 +1,7 @@
+Vendored from https://github.com/L0LC0D3/chrome_gui
+Commit 3deedb4361a86b08958e1954ea01c1c6ab9d7bf7
+MIT licence (see LICENSE).
+
+Local changes:
+- chrome/controls/core/draw.cpp, draw::text_height: measure without DT_VCENTER. Single lines came back at half
+  height, which cut the title and the link off toasts.
